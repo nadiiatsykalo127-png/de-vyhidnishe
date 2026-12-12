@@ -4,7 +4,7 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f9f4;color:#142f29;font:16px/1.45 system-ui,sans-serif}main,header,footer{width:min(1140px,93%);margin:auto}header,.row,.controls,nav,.step{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{padding:19px 0}button,input,select{font:inherit;color:inherit;border:1px solid #dbe2dc;border-radius:14px;background:white;padding:10px 14px}button,select{cursor:pointer}button{font-weight:650}button:hover{filter:brightness(.94)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #de8c15}button:disabled{opacity:.55;cursor:default}.brand{font-weight:850;font-size:23px;letter-spacing:-1px}.brand span{color:#168354}.green,nav .on{color:white;background:#10523e;border-color:#10523e}.city{margin-left:auto}.notice{background:#fff2c6;text-align:center;padding:8px 12px;font-size:14px;color:#604718}.hero{background:#104d3a;border-radius:26px;color:#fff;padding:32px 5%;position:relative;overflow:hidden;margin:5px 0 22px}.hero svg{width:37%;position:absolute;height:100%;right:2%;top:0}.hero div{position:relative;width:66%}h1{font-size:clamp(32px,4vw,55px);line-height:1.06;letter-spacing:-1.6px;margin:10px 0 14px}.hero p{margin:0 0 20px;color:#dcf1e6}.lime{background:#dcf881;border:0;color:#183b2a}.label{font-weight:750;letter-spacing:1.2px;font-size:12px;color:#daf783}.controls{flex-wrap:wrap}.controls input{flex:1;min-width:180px;padding:14px 16px}.controls select{padding:14px 10px}nav{flex-wrap:wrap;margin:14px 0 25px;gap:7px}nav button{font-size:14px;border-radius:40px}h2,h3,p{margin:0}h2{letter-spacing:-.6px}small,.sub,footer{color:#546963;font-size:14px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:14px}article,dialog{background:white;border:1px solid #dfe6df;border-radius:20px;padding:18px}article{display:flex;flex-direction:column;gap:12px}article h3{font-size:17px}.icon{font-size:31px;background:#f4f6ec;padding:6px 10px;border-radius:15px}.head{display:flex;align-items:center;gap:12px}.heart{margin-left:auto;border:0;font-size:25px;padding:5px;color:#ab3851}.price{padding:6px 9px;font-size:14px;background:#f7f8f6;border-radius:9px;margin-bottom:4px}.best{background:#e8f6df;color:#115938;font-weight:700}.price b{font-variant-numeric:tabular-nums}.step{gap:8px}.step button{padding:6px 13px}.bottom{margin-top:auto}footer{padding:30px 0 100px}details{margin:12px 0}summary{cursor:pointer;font-weight:700}dialog{width:min(550px,96%);max-height:90dvh;color:inherit}dialog::backdrop{background:#0a3029a8}dialog .row{padding:8px 0}dialog .price{padding:10px}.group{margin:14px 0 8px;padding:14px;background:#f3f7ef;border-radius:14px}.group h3{margin-bottom:7px}.group p{margin:6px 0}.float{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);box-shadow:0 4px 18px #142f2933;min-width:240px}.close{font-size:20px;padding:4px 12px}
 @media(max-width:650px){header{gap:6px;padding:14px 0}.brand{font-size:18px}.city{font-size:12px}header button{padding:9px;font-size:14px}.hero{padding:22px 18px}.hero div{width:100%}.hero svg{height:100px;width:110px;right:0;top:auto;bottom:0}.hero p{font-size:14px;width:85%}.hero button{font-size:14px;padding:12px 9px}.controls input{flex-basis:100%}.controls select{font-size:14px;flex:1;min-width:0}nav button{padding:8px 11px;font-size:13px}h2{font-size:20px}.notice{font-size:12px}.step{gap:6px}.step button{padding:7px 11px}}
-</style></head><body>
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.actions a{padding:10px 12px;background:#124e39;color:white;border-radius:12px;font-size:14px;font-weight:600;text-decoration:none}.actions a+a{background:#e3f4e9;color:#124e39}.plan{margin:10px 0;padding:10px 0;border-bottom:1px solid #ddd}.plan summary{cursor:pointer;font-weight:700}.plan label{display:block;padding:6px 0;font-size:14px}.plan input[type=checkbox]{width:18px;height:18px;padding:0;vertical-align:middle;accent-color:#124e39}.plan input:checked+span{text-decoration:line-through;opacity:.65}</style></head><body>
 <div class=notice><b>Демо для Дніпра.</b> Усі ціни та наявність умовні. Перевіряйте пропозиції в магазинах.</div>
 <header><div class=brand>Де <span>вигідніше?</span></div><span class=city>⌖ Дніпро</span><button class=green onclick="basket()">Кошик · <span id=count>0</span></button></header>
 <main><div class=hero><svg viewBox="0 0 380 260" aria-hidden="true">
@@ -14,32 +14,32 @@
 <g transform="rotate(9 180 90)"><path d="M148 145V68l11-20h38l11 20v77" fill="#fff5da"/><path d="M148 68h60l-11-20h-38" fill="#abe3e4"/><path d="M159 44h38" stroke="#67c5c8" stroke-width="10"/><path d="M148 88h60v34h-60" fill="#61b9c3"/></g>
 <circle cx="252" cy="113" r="35" fill="#ff8056"/><path d="M249 84q-3-17 15-18" fill="none" stroke="#214b2f" stroke-width="5"/>
 <path d="M62 116h259l-27 104q-2 13-19 13H106q-16 0-18-13" fill="#f9d879"/><path d="M88 130h205M117 154l9 53m37-53 4 53m38-53-4 53m50-53-10 53" stroke="#d79642" stroke-width="13" stroke-linecap="round"/><rect x="54" y="108" width="273" height="23" rx="9" fill="#fff1b3"/><g transform="rotate(12 304 172)"><circle cx="304" cy="172" r="40" fill="#dcf881"/><text x="304" y="188" font-size="46" font-weight="900" fill="#124e39" text-anchor="middle">%</text></g></svg>
-<div><span class=label>ПОРІВНЯННЯ ЦІН · 5 МЕРЕЖ</span><h1>Де дешевше купити<br>весь кошик?</h1><p>Обирай товари й порівнюй суму в одному або двох магазинах.</p><button class=lime onclick="sample()">Спробувати на прикладі →</button></div></div>
+<div><span class=label>ПОРІВНЯННЯ ЦІН · ДНІПРО · АТБ І VARUS</span><h1>Де дешевше купити<br>весь кошик?</h1><p>Обирай товари й порівнюй суму в одному або двох магазинах.</p><button class=lime onclick="sample()">Спробувати на прикладі →</button></div></div>
 <div class=controls><input type=search id=q aria-label="Пошук" placeholder="Знайти молоко, каву, шампунь…"><select id=shop aria-label="Мережа"><option value="">Усі мережі</option></select><select id=sort aria-label="Сортування"><option>За списком</option><option>Дешевші спочатку</option><option>Більша різниця цін</option></select></div>
 <nav id=tabs></nav><div class=row><h2 id=title>Усі товари</h2><small id=result aria-live=polite></small></div><div id=grid></div>
 <footer><details open><summary>Як ми порівнюємо</summary>Показуємо умовні ціни у гривнях за однакову фасовку. Зелений рядок — найнижча серед показаних цін. Фільтр мережі діє на каталог. Кошик завжди порівнює всі мережі з повним набором товарів. Доставка, дорога та персональні знижки не враховані.</details><details><summary>Про сайт і дані</summary>«Де вигідніше?» — незалежний демонстраційний проєкт для Дніпра. Ми поки не отримуємо цін від торговельних мереж і не приймаємо замовлень. Назви магазинів використано для ілюстрації. Кошик та обране зберігаються в цьому браузері, якщо доступне локальне сховище.</details></footer></main>
-<button id=bar hidden class="float green" onclick="basket()"></button><dialog id=dlg aria-label="Кошик"><div class=row><h2>Мій кошик</h2><button aria-label="Закрити" class=close onclick="el('dlg').close()">×</button></div><small>Демонстраційний розрахунок · Дніпро</small><div id=inside></div><button class=green onclick="el('dlg').close()">До каталогу</button> <button id=clear onclick="cart={};refresh()">Очистити</button></dialog>
+<button id=bar hidden class="float green" onclick="basket()"></button><dialog id=dlg aria-label="Кошик"><div class=row><h2>Мій кошик</h2><button aria-label="Закрити" class=close onclick="el('dlg').close()">×</button></div><small>Дніпро · Умовні ціни · Кошик не переноситься на сайт магазину</small><div id=inside></div><button class=green onclick="el('dlg').close()">До каталогу</button> <button id=clear onclick="cart={};refresh()">Очистити</button></dialog>
 <script>
-const el=id=>document.getElementById(id),stores=['АТБ','VARUS','Сільпо','EVA','PROSTOR'],cats=['Усі товари','Продукти','Побутова хімія','Догляд','♡ Обране']
+const el=id=>document.getElementById(id),stores=['АТБ','VARUS'],cats=['Усі товари','Продукти','Побутова хімія','Догляд','♡ Обране']
 const products=[
-[1,'🥛','Молоко 2,5%',900,'мл',46.9,43.5,49],
-[1,'🥚','Яйця курячі С1',10,'шт.',69,74.5,72],
-[1,'🧈','Масло 82,5%',180,'г',102,94.9,108],
-[1,'☕','Кава мелена',250,'г',210,225,189.9],
-[1,'🌻','Олія соняшникова',850,'мл',72,79,75],
-[1,'🍚','Рис довгозернистий',1000,'г',61,55,66],
-[1,'🍎','Яблука Голден',1000,'г',37.9,39,34],
-[1,'🍝','Спагеті',500,'г',52,43.5,49],
-[2,'🫧','Капсули для прання',30,'шт.',469,419,455,399,429],
-[2,'🍋','Засіб для посуду',500,'мл',52,48.9,61,55,46],
-[2,'🧻','Туалетний папір, 3 шари',8,'рул.',115,129,119,109,121],
-[2,'🧽','Губки кухонні',5,'шт.',24,27,25,22,20],
-[2,'🪣','Гель для прибирання',1000,'мл',95,85,99,92,79],
-[3,'🧴','Шампунь для волосся',400,'мл',143,159,150,129,134],
-[3,'🪥','Зубна паста',75,'мл',75,70,89,68,74],
-[3,'🧼','Мило рідке',300,'мл',55,52,61,50,48],
-[3,'🌿','Міцелярна вода',400,'мл',null,159,175,145,139],
-[3,'🌸','Крем для рук',75,'мл',null,null,null,69,59]
+[1,'🥛','Молоко 2,5%',900,'мл',46.9,43.5],
+[1,'🥚','Яйця курячі С1',10,'шт.',69,74.5],
+[1,'🧈','Масло 82,5%',180,'г',102,94.9],
+[1,'☕','Кава мелена',250,'г',210,225],
+[1,'🌻','Олія соняшникова',850,'мл',72,79],
+[1,'🍚','Рис довгозернистий',1000,'г',61,55],
+[1,'🍎','Яблука Голден',1000,'г',37.9,39],
+[1,'🍝','Спагеті',500,'г',52,43.5],
+[2,'🫧','Капсули для прання',30,'шт.',469,419],
+[2,'🍋','Засіб для посуду',500,'мл',52,48.9],
+[2,'🧻','Туалетний папір, 3 шари',8,'рул.',115,129],
+[2,'🧽','Губки кухонні',5,'шт.',24,27],
+[2,'🪣','Гель для прибирання',1000,'мл',95,85],
+[3,'🧴','Шампунь для волосся',400,'мл',143,159],
+[3,'🪥','Зубна паста',75,'мл',75,70],
+[3,'🧼','Мило рідке',300,'мл',55,52],
+[3,'🌿','Міцелярна вода',400,'мл',null,159],
+
 ].map(([c,e,t,n,u,...p],id)=>({c,e,t,n,u,id,p:p.map(v=>v==null?null:Math.round(v*100))}))
 let cart={},fav=[],cat=0
 try{[cart,fav]=JSON.parse(localStorage.getItem('de-demo1'))||[{},[]]}catch{}
@@ -51,20 +51,28 @@ function sample(){if(!ids().length)cart={0:1,1:1,2:1,3:1,8:1};basket()}
 function basket(){refresh();el('dlg').showModal()}
 function compare(list){
 let plans=[]
-for(let i=0;i<5;i++)for(let j=i;j<5;j++){
+for(let i=0;i<stores.length;i++)for(let j=i;j<stores.length;j++){
 let sum=0,lines={},valid=true
 for(let a of list){let x=(a.p[i]??Infinity)<=(a.p[j]??Infinity)?i:j;if(a.p[x]==null){valid=false;break}
-let v=a.p[x]*cart[a.id];sum+=v;(lines[x]??=[]).push(a.t+' × '+cart[a.id]+' — '+money(v))}
+let v=a.p[x]*cart[a.id];sum+=v;(lines[x]??=[]).push(a.t+' · '+a.n+' '+a.u+' × '+cart[a.id]+' — '+money(v))}
 if(valid&&Object.keys(lines).length===(i===j?1:2))plans.push({sum,lines,one:i===j,name:Object.keys(lines).map(k=>stores[k]).join(' + ')})}
 return plans.sort((a,b)=>a.sum-b.sum)}
+function links(k){
+let url=k==0?'https://www.atbmarket.com/':'https://varus.ua/'
+return '<div class="actions"><a target="_blank" rel="noopener noreferrer" href="'+url+'">Замовити на сайті '+stores[k]+' ↗</a><a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(stores[k]+' супермаркет Дніпро')+'">Магазини на карті ↗</a></div>'
+}
+function checklist(k,l){
+return l.map(s=>'<label><input type="checkbox"> <span>'+s+'</span></label>').join('')+links(k)
+}
 function refresh(){
-try{localStorage.setItem('de-demo1',JSON.stringify([cart,fav]))}catch{}
+
 let list=ids(),n=list.reduce((s,a)=>s+cart[a.id],0),plans=compare(list),one=plans.filter(x=>x.one),two=plans.find(x=>!x.one)
 el('count').textContent=n;el('bar').hidden=!n;el('bar').textContent='Кошик · '+n+(plans.length?'　від '+money(plans[0].sum):'')
+try{localStorage.setItem('de-demo1',JSON.stringify([cart,fav]))}catch{}
 el('clear').hidden=!n
 el('inside').innerHTML=n?list.map(a=>'<div class=row><div>'+a.t+'<br><small>'+a.n+' '+a.u+'</small></div>'+step(a.id)+'</div>').join('')+
-'<div class=group><h3>Один магазин</h3>'+(one.map((x,i)=>'<div class="row price '+(!i?'best':'')+'">'+x.name+'<b>'+money(x.sum)+'</b></div>').join('')||'Жодна мережа не має всього набору.')+'<small>Мережі без ціни на хоча б один товар пропущено.</small></div>'+
-(two&&(!one.length||two.sum<one[0].sum)?'<div class=group><h3>Два магазини · '+money(two.sum)+'</h3>'+Object.entries(two.lines).map(([k,l])=>'<b>'+stores[k]+'</b><p>'+l.join('<br>')+'</p>').join('')+(one.length?'<b>Економія '+money(one[0].sum-two.sum)+'</b> порівняно з найдешевшим повним кошиком в одній мережі.':'')+'</div>':one.length?'<p>Поділ між двома магазинами не зменшить суму.</p>':'Немає повного набору.')+'<p class=sub>Без вартості дороги та доставки.</p>':'<p>Додай товари або спробуй готовий приклад.</p>'
+'<div class=group><h3>Один магазин</h3>'+(one.map((x,i)=>'<details class="plan" '+(!i?'open':'')+'><summary>'+x.name+' · '+money(x.sum)+'</summary>'+checklist(Object.keys(x.lines)[0],Object.values(x.lines)[0])+'</details>').join('')||'Жодна мережа не має всього набору.')+'<small>Мережі без ціни на хоча б один товар пропущено.</small></div>'+
+(two&&(!one.length||two.sum<one[0].sum)?'<div class=group><h3>Два магазини · '+money(two.sum)+'</h3>'+Object.entries(two.lines).map(([k,l])=>'<div class=plan><b>'+stores[k]+'</b>'+checklist(k,l)+'</div>').join('')+(one.length?'<b>Економія '+money(one[0].sum-two.sum)+'</b> порівняно з найдешевшим повним кошиком в одній мережі.':'')+'</div>':one.length?'<p>Поділ між двома магазинами не зменшить суму.</p>':'Немає повного набору.')+'<p class=sub>Ціни умовні, без дороги й доставки. На сайті магазину товари потрібно додати заново. Позначки у списку діють до зміни кошика або повторного відкриття.</p>':'<p>Додай товари або спробуй готовий приклад.</p>'
 render()}
 function render(){
 let query=el('q').value.trim().toLowerCase(),shop=el('shop').value,sort=el('sort').selectedIndex
